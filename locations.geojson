@@ -110,8 +110,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -66.492948,
-          18.427137
+          -52.666062,
+          -26.215115
         ]
       }
     },
@@ -1169,13 +1169,13 @@
         "square_footage": "47494",
         "acreage": "18.37",
         "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1647457-lease"
+        "listing_url": ""
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.139496,
-          39.907097
+          -75.142053,
+          39.922091
         ]
       }
     },
@@ -1858,8 +1858,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -77.362584,
-          37.238568
+          -77.363777,
+          37.239103
         ]
       }
     },
@@ -2086,8 +2086,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.10369,
-          39.993361
+          -75.092225,
+          39.980366
         ]
       }
     },
@@ -2276,8 +2276,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.137869,
-          40.984761
+          -74.13785,
+          40.984789
         ]
       }
     },
@@ -2461,13 +2461,13 @@
         "square_footage": "181012",
         "acreage": "7.24",
         "lease_square_footage": "",
-        "listing_url": ""
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1633786-sale"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.166853,
-          39.952756
+          -75.03722,
+          40.020355
         ]
       }
     },
@@ -5468,8 +5468,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.074588,
-          39.999568
+          -75.10528,
+          39.983736
         ]
       }
     },
