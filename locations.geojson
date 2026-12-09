@@ -232,44 +232,6 @@
     {
       "type": "Feature",
       "properties": {
-        "Owner": "Shaun Kirchin",
-        "Property": "Laurens, SC - 101 Michelin Drive  - Listing  26",
-        "Deal: Deal Name": "Laurens, SC - 101 Michelin Drive  - Listing  26",
-        "Deal: Record Type": "Lease",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "7/1/2026",
-        "Listing Expiration Date": "10/31/2026",
-        "Square Footage": "1170972",
-        "Acreage": "118",
-        "Lease Square Footage": "",
-        "broker_name": "Shaun Kirchin",
-        "broker_email": "skirchin@binswanger.com",
-        "address": "101 Michelin Drive, Laurens, SC",
-        "city_state": "Laurens, SC",
-        "street_address": "101 Michelin Drive",
-        "deal_name": "Laurens, SC - 101 Michelin Drive  - Listing  26",
-        "record_type": "Lease",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "7/1/2026",
-        "listing_expiration_date": "10/31/2026",
-        "square_footage": "1170972",
-        "acreage": "118",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=101-Michelin-Dr-lease"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.010584,
-          34.564376
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "Owner": "David Barber",
         "Property": "Newnan, GA - 95 Innovation Way - Listing 26",
         "Deal: Deal Name": "Newnan, GA - 95 Innovation Way - Listing 26",
@@ -391,7 +353,7 @@
         "Asking Price": "37500000",
         "Lease Rate": "",
         "Listing Effective Date": "10/13/2025",
-        "Listing Expiration Date": "10/12/2027",
+        "Listing Expiration Date": "1/31/2027",
         "Square Footage": "515654",
         "Acreage": "70",
         "Lease Square Footage": "",
@@ -405,7 +367,7 @@
         "asking_price": "37500000",
         "lease_rate": "",
         "listing_effective_date": "10/13/2025",
-        "listing_expiration_date": "10/12/2027",
+        "listing_expiration_date": "1/31/2027",
         "square_footage": "515654",
         "acreage": "70",
         "lease_square_footage": "",
@@ -619,7 +581,7 @@
         "Asking Price": "32000000",
         "Lease Rate": "",
         "Listing Effective Date": "10/14/2025",
-        "Listing Expiration Date": "10/13/2026",
+        "Listing Expiration Date": "10/13/2027",
         "Square Footage": "470000",
         "Acreage": "44.37",
         "Lease Square Footage": "",
@@ -633,7 +595,7 @@
         "asking_price": "32000000",
         "lease_rate": "",
         "listing_effective_date": "10/14/2025",
-        "listing_expiration_date": "10/13/2026",
+        "listing_expiration_date": "10/13/2027",
         "square_footage": "470000",
         "acreage": "44.37",
         "lease_square_footage": "",
@@ -644,6 +606,44 @@
         "coordinates": [
           -92.183197,
           34.705268
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Michael Torsiello",
+        "Property": "Carneys Point, NJ - 505 Shell Road (Block 193, Lots 4 & 4.01) - Listing 26",
+        "Deal: Deal Name": "Carneys Point, NJ - 505 Shell Road (Block 193, Lots 4 & 4.01) - Listing 26",
+        "Deal: Record Type": "Lease",
+        "Asking Price": "",
+        "Lease Rate": "",
+        "Listing Effective Date": "11/2/2026",
+        "Listing Expiration Date": "5/1/2027",
+        "Square Footage": "243000",
+        "Acreage": "41.89",
+        "Lease Square Footage": "",
+        "broker_name": "Michael Torsiello",
+        "broker_email": "mtorsiello@binswanger.com",
+        "address": "505 Shell Road (Block 193, Lots 4 & 4.01), Carneys Point, NJ",
+        "city_state": "Carneys Point, NJ",
+        "street_address": "505 Shell Road (Block 193, Lots 4 & 4.01)",
+        "deal_name": "Carneys Point, NJ - 505 Shell Road (Block 193, Lots 4 & 4.01) - Listing 26",
+        "record_type": "Lease",
+        "asking_price": "",
+        "lease_rate": "",
+        "listing_effective_date": "11/2/2026",
+        "listing_expiration_date": "5/1/2027",
+        "square_footage": "243000",
+        "acreage": "41.89",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1714258-lease"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.484452,
+          39.687815
         ]
       }
     },
@@ -720,44 +720,6 @@
         "coordinates": [
           -97.87031,
           38.054249
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Zach Binswanger",
-        "Property": "Manitowoc, WI - Parcel 836-204-040 - Listing 25",
-        "Deal: Deal Name": "Manitowoc, WI - Parcel 836-204-040 - Listing 25",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "11/21/2025",
-        "Listing Expiration Date": "11/20/2026",
-        "Square Footage": "",
-        "Acreage": "33.34",
-        "Lease Square Footage": "",
-        "broker_name": "Zach Binswanger",
-        "broker_email": "zbinswanger@binswanger.com",
-        "address": "Parcel 836-204-040, Manitowoc, WI",
-        "city_state": "Manitowoc, WI",
-        "street_address": "Parcel 836-204-040",
-        "deal_name": "Manitowoc, WI - Parcel 836-204-040 - Listing 25",
-        "record_type": "Sale",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "11/21/2025",
-        "listing_expiration_date": "11/20/2026",
-        "square_footage": "",
-        "acreage": "33.34",
-        "lease_square_footage": "",
-        "listing_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -87.65776,
-          44.091223
         ]
       }
     },
@@ -882,7 +844,7 @@
         "Property": "Maumelle, AR - 400 Murphy Drive - Listing 25",
         "Deal: Deal Name": "Maumelle, AR - 400 Murphy Drive - Listing 25",
         "Deal: Record Type": "Sale",
-        "Asking Price": "50000000",
+        "Asking Price": "55000000",
         "Lease Rate": "",
         "Listing Effective Date": "3/28/2025",
         "Listing Expiration Date": "3/27/2027",
@@ -896,7 +858,7 @@
         "street_address": "400 Murphy Drive",
         "deal_name": "Maumelle, AR - 400 Murphy Drive - Listing 25",
         "record_type": "Sale",
-        "asking_price": "50000000",
+        "asking_price": "55000000",
         "lease_rate": "",
         "listing_effective_date": "3/28/2025",
         "listing_expiration_date": "3/27/2027",
@@ -954,6 +916,44 @@
     {
       "type": "Feature",
       "properties": {
+        "Owner": "Crawford Standard",
+        "Property": "Fayetteville, TN - 1600 Wilson Parkway - Listing 26",
+        "Deal: Deal Name": "Fayetteville, TN - 1600 Wilson Parkway - Listing 26",
+        "Deal: Record Type": "Lease",
+        "Asking Price": "",
+        "Lease Rate": "5",
+        "Listing Effective Date": "11/19/2026",
+        "Listing Expiration Date": "11/18/2027",
+        "Square Footage": "203000",
+        "Acreage": "26",
+        "Lease Square Footage": "",
+        "broker_name": "Crawford Standard",
+        "broker_email": "cstandard@binswanger.com",
+        "address": "1600 Wilson Parkway, Fayetteville, TN",
+        "city_state": "Fayetteville, TN",
+        "street_address": "1600 Wilson Parkway",
+        "deal_name": "Fayetteville, TN - 1600 Wilson Parkway - Listing 26",
+        "record_type": "Lease",
+        "asking_price": "",
+        "lease_rate": "5",
+        "listing_effective_date": "11/19/2026",
+        "listing_expiration_date": "11/18/2027",
+        "square_footage": "203000",
+        "acreage": "26",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=Fayetteville-TN-Lease"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -86.592906,
+          35.154873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "Owner": "Tim Pennington",
         "Property": "Buffalo, NY - 231 Ship Canal Parkway - Listing 25",
         "Deal: Deal Name": "Buffalo, NY - 231 Ship Canal Parkway - Listing 25",
@@ -979,7 +979,7 @@
         "square_footage": "276500",
         "acreage": "25.08",
         "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1661547-lease"
+        "listing_url": ""
       },
       "geometry": {
         "type": "Point",
@@ -1075,7 +1075,7 @@
         "Asking Price": "4000000",
         "Lease Rate": "",
         "Listing Effective Date": "12/16/2025",
-        "Listing Expiration Date": "12/15/2026",
+        "Listing Expiration Date": "12/15/2027",
         "Square Footage": "130000",
         "Acreage": "21",
         "Lease Square Footage": "",
@@ -1089,7 +1089,7 @@
         "asking_price": "4000000",
         "lease_rate": "",
         "listing_effective_date": "12/16/2025",
-        "listing_expiration_date": "12/15/2026",
+        "listing_expiration_date": "12/15/2027",
         "square_footage": "130000",
         "acreage": "21",
         "lease_square_footage": "",
@@ -1176,6 +1176,44 @@
         "coordinates": [
           -75.142053,
           39.922091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Tim Pennington",
+        "Property": "Weisenberg, PA - 9775 Commerce Circle - Listing 25",
+        "Deal: Deal Name": "Weisenberg, PA - 9775 Commerce Circle - Listing 25",
+        "Deal: Record Type": "Lease",
+        "Asking Price": "",
+        "Lease Rate": "",
+        "Listing Effective Date": "7/14/2025",
+        "Listing Expiration Date": "3/31/2027",
+        "Square Footage": "226417",
+        "Acreage": "17.28",
+        "Lease Square Footage": "",
+        "broker_name": "Tim Pennington",
+        "broker_email": "tpennington@binswanger.com",
+        "address": "9775 Commerce Circle, Weisenberg, PA",
+        "city_state": "Weisenberg, PA",
+        "street_address": "9775 Commerce Circle",
+        "deal_name": "Weisenberg, PA - 9775 Commerce Circle - Listing 25",
+        "record_type": "Lease",
+        "asking_price": "",
+        "lease_rate": "",
+        "listing_effective_date": "7/14/2025",
+        "listing_expiration_date": "3/31/2027",
+        "square_footage": "226417",
+        "acreage": "17.28",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1516357-lease"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.711128,
+          40.581641
         ]
       }
     },
@@ -1410,44 +1448,6 @@
     {
       "type": "Feature",
       "properties": {
-        "Owner": "Carson Erard",
-        "Property": "Longmont, CO - 4120 Specialty Place - Listing 26",
-        "Deal: Deal Name": "Longmont, CO - 4120 Specialty Place - Listing 26",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "2/6/2026",
-        "Listing Expiration Date": "2/5/2027",
-        "Square Footage": "129304",
-        "Acreage": "14.9",
-        "Lease Square Footage": "",
-        "broker_name": "Carson Erard",
-        "broker_email": "cerard@binswanger.com",
-        "address": "4120 Specialty Place, Longmont, CO",
-        "city_state": "Longmont, CO",
-        "street_address": "4120 Specialty Place",
-        "deal_name": "Longmont, CO - 4120 Specialty Place - Listing 26",
-        "record_type": "Sale",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "2/6/2026",
-        "listing_expiration_date": "2/5/2027",
-        "square_footage": "129304",
-        "acreage": "14.9",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=Longmont-CO-Sale"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.977461,
-          40.143294
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "Owner": "Nick Biedron",
         "Property": "Waterford, NY - 7 Schoolhouse Lane - Listing 25",
         "Deal: Deal Name": "Waterford, NY - 7 Schoolhouse Lane - Listing 25",
@@ -1587,51 +1587,13 @@
         "square_footage": "82000",
         "acreage": "13.2",
         "lease_square_footage": "",
-        "listing_url": ""
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1719010-lease"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -75.152897,
           40.168872
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Michael Torsiello",
-        "Property": "Lawrence Township, NJ - 239-241 Bakers Basin Road - Listing 25",
-        "Deal: Deal Name": "Lawrence Township, NJ - 239-241 Bakers Basin Road - Listing 25",
-        "Deal: Record Type": "Lease",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "12/15/2025",
-        "Listing Expiration Date": "12/14/2026",
-        "Square Footage": "2500",
-        "Acreage": "12.97",
-        "Lease Square Footage": "",
-        "broker_name": "Michael Torsiello",
-        "broker_email": "mtorsiello@binswanger.com",
-        "address": "239-241 Bakers Basin Road, Lawrence Township, NJ",
-        "city_state": "Lawrence Township, NJ",
-        "street_address": "239-241 Bakers Basin Road",
-        "deal_name": "Lawrence Township, NJ - 239-241 Bakers Basin Road - Listing 25",
-        "record_type": "Lease",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "12/15/2025",
-        "listing_expiration_date": "12/14/2026",
-        "square_footage": "2500",
-        "acreage": "12.97",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1588990-lease"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.697696,
-          40.274128
         ]
       }
     },
@@ -1866,6 +1828,44 @@
     {
       "type": "Feature",
       "properties": {
+        "Owner": "David Barber",
+        "Property": "Anniston, AL - 2412 Eulaton Road - Listing 25",
+        "Deal: Deal Name": "Anniston, AL - 2412 Eulaton Road - Listing 25",
+        "Deal: Record Type": "Sale",
+        "Asking Price": "400000",
+        "Lease Rate": "",
+        "Listing Effective Date": "7/23/2025",
+        "Listing Expiration Date": "11/3/2027",
+        "Square Footage": "",
+        "Acreage": "10.6",
+        "Lease Square Footage": "",
+        "broker_name": "David Barber",
+        "broker_email": "DBarber@binswanger.com",
+        "address": "2412 Eulaton Road, Anniston, AL",
+        "city_state": "Anniston, AL",
+        "street_address": "2412 Eulaton Road",
+        "deal_name": "Anniston, AL - 2412 Eulaton Road - Listing 25",
+        "record_type": "Sale",
+        "asking_price": "400000",
+        "lease_rate": "",
+        "listing_effective_date": "7/23/2025",
+        "listing_expiration_date": "11/3/2027",
+        "square_footage": "",
+        "acreage": "10.6",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=2412-Eulaton-Road"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -85.864543,
+          33.654151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "Owner": "Michael Torsiello",
         "Property": "Clayton, NJ - 932 North Delsea Drive - Listing 26",
         "Deal: Deal Name": "Clayton, NJ - 932 North Delsea Drive - Listing 26",
@@ -1974,6 +1974,44 @@
         "coordinates": [
           -87.866947,
           41.755906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Holmes Davis",
+        "Property": "Corsicana, TX - 1700 South I-45 - Listing 26",
+        "Deal: Deal Name": "Corsicana, TX - 1700 South I-45 - Listing 26",
+        "Deal: Record Type": "Lease",
+        "Asking Price": "",
+        "Lease Rate": "",
+        "Listing Effective Date": "2/26/2026",
+        "Listing Expiration Date": "2/26/2027",
+        "Square Footage": "115000",
+        "Acreage": "9.86",
+        "Lease Square Footage": "",
+        "broker_name": "Holmes Davis",
+        "broker_email": "hdavis@binswanger.com",
+        "address": "1700 South I-45, Corsicana, TX",
+        "city_state": "Corsicana, TX",
+        "street_address": "1700 South I-45",
+        "deal_name": "Corsicana, TX - 1700 South I-45 - Listing 26",
+        "record_type": "Lease",
+        "asking_price": "",
+        "lease_rate": "",
+        "listing_effective_date": "2/26/2026",
+        "listing_expiration_date": "2/26/2027",
+        "square_footage": "115000",
+        "acreage": "9.86",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1700-South-I45"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -96.44499,
+          32.07756
         ]
       }
     },
@@ -2132,44 +2170,6 @@
     {
       "type": "Feature",
       "properties": {
-        "Owner": "Tamar Arslanian",
-        "Property": "Kirchentellinsfurt, Germany - Mahdenstrasse 6 - Listing 26",
-        "Deal: Deal Name": "Kirchentellinsfurt, Germany - Mahdenstrasse 6 - Listing 26",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "3/2/2026",
-        "Listing Expiration Date": "3/1/2027",
-        "Square Footage": "575000",
-        "Acreage": "9",
-        "Lease Square Footage": "",
-        "broker_name": "Tamar Arslanian",
-        "broker_email": "tarslanian@binswanger.com",
-        "address": "Mahdenstrasse 6, Kirchentellinsfurt, Germany",
-        "city_state": "Kirchentellinsfurt, Germany",
-        "street_address": "Mahdenstrasse 6",
-        "deal_name": "Kirchentellinsfurt, Germany - Mahdenstrasse 6 - Listing 26",
-        "record_type": "Sale",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "3/2/2026",
-        "listing_expiration_date": "3/1/2027",
-        "square_footage": "575000",
-        "acreage": "9",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=kirchentellinsfurt"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          9.171471,
-          48.542685
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "Owner": "Tim Pennington",
         "Property": "Emmaus, PA - 803-927 Broad Street - Listing 26",
         "Deal: Deal Name": "Emmaus, PA - 803-927 Broad Street - Listing 26",
@@ -2276,8 +2276,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -74.13785,
-          40.984789
+          -74.137916,
+          40.984855
         ]
       }
     },
@@ -2392,6 +2392,44 @@
         "coordinates": [
           -75.14094,
           39.93601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Doug Faris",
+        "Property": "Charlotte, NC - 11945 Goodrich Drive - Listing 26",
+        "Deal: Deal Name": "Charlotte, NC - 11945 Goodrich Drive - Listing 26",
+        "Deal: Record Type": "Sale",
+        "Asking Price": "6735000",
+        "Lease Rate": "",
+        "Listing Effective Date": "11/11/2026",
+        "Listing Expiration Date": "8/10/2027",
+        "Square Footage": "40740",
+        "Acreage": "7.84",
+        "Lease Square Footage": "",
+        "broker_name": "Doug Faris",
+        "broker_email": "DFaris@binswanger.com",
+        "address": "11945 Goodrich Drive, Charlotte, NC",
+        "city_state": "Charlotte, NC",
+        "street_address": "11945 Goodrich Drive",
+        "deal_name": "Charlotte, NC - 11945 Goodrich Drive - Listing 26",
+        "record_type": "Sale",
+        "asking_price": "6735000",
+        "lease_rate": "",
+        "listing_effective_date": "11/11/2026",
+        "listing_expiration_date": "8/10/2027",
+        "square_footage": "40740",
+        "acreage": "7.84",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=11945-Goodrich-Dr-Sale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.96249,
+          35.12719
         ]
       }
     },
@@ -2626,44 +2664,6 @@
     {
       "type": "Feature",
       "properties": {
-        "Owner": "Jonathan Elkins",
-        "Property": "Whitehouse Station, NJ - 388 US Highway 22 W - Listing 26",
-        "Deal: Deal Name": "Whitehouse Station, NJ - 388 US Highway 22 W - Listing 26",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "5/1/2026",
-        "Listing Expiration Date": "10/31/2026",
-        "Square Footage": "63000",
-        "Acreage": "5.84",
-        "Lease Square Footage": "",
-        "broker_name": "Jonathan Elkins",
-        "broker_email": "JElkins@binswanger.com",
-        "address": "388 US Highway 22 W, Whitehouse Station, NJ",
-        "city_state": "Whitehouse Station, NJ",
-        "street_address": "388 US Highway 22 W",
-        "deal_name": "Whitehouse Station, NJ - 388 US Highway 22 W - Listing 26",
-        "record_type": "Sale",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "5/1/2026",
-        "listing_expiration_date": "10/31/2026",
-        "square_footage": "63000",
-        "acreage": "5.84",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1642680-sale"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.758429,
-          40.620316
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "Owner": "Jason Kramer",
         "Property": "Ashland, VA - 12075 Harley Club Drive - Listing 25",
         "Deal: Deal Name": "Ashland, VA - 12075 Harley Club Drive - Listing 25",
@@ -2727,7 +2727,7 @@
         "square_footage": "26620",
         "acreage": "5.34",
         "lease_square_footage": "",
-        "listing_url": ""
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1568859-sale"
       },
       "geometry": {
         "type": "Point",
@@ -2817,6 +2817,44 @@
       "type": "Feature",
       "properties": {
         "Owner": "Michael Torsiello",
+        "Property": "West Deptford, NJ - 1273 Imperial Way - Listing 26",
+        "Deal: Deal Name": "West Deptford, NJ - 1273 Imperial Way - Listing 26",
+        "Deal: Record Type": "Lease",
+        "Asking Price": "",
+        "Lease Rate": "",
+        "Listing Effective Date": "11/6/2026",
+        "Listing Expiration Date": "11/5/2027",
+        "Square Footage": "43000",
+        "Acreage": "4.98",
+        "Lease Square Footage": "",
+        "broker_name": "Michael Torsiello",
+        "broker_email": "mtorsiello@binswanger.com",
+        "address": "1273 Imperial Way, West Deptford, NJ",
+        "city_state": "West Deptford, NJ",
+        "street_address": "1273 Imperial Way",
+        "deal_name": "West Deptford, NJ - 1273 Imperial Way - Listing 26",
+        "record_type": "Lease",
+        "asking_price": "",
+        "lease_rate": "",
+        "listing_effective_date": "11/6/2026",
+        "listing_expiration_date": "11/5/2027",
+        "square_footage": "43000",
+        "acreage": "4.98",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1718414-lease"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.195271,
+          39.834161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Michael Torsiello",
         "Property": "Winslow Township, NJ - 134 North Route 73 - Listing 26",
         "Deal: Deal Name": "Winslow Township, NJ - 134 North Route 73 - Listing 26",
         "Deal: Record Type": "Sale",
@@ -2841,7 +2879,7 @@
         "square_footage": "",
         "acreage": "4.93",
         "lease_square_footage": "",
-        "listing_url": ""
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1717056-sale"
       },
       "geometry": {
         "type": "Point",
@@ -3500,6 +3538,44 @@
     {
       "type": "Feature",
       "properties": {
+        "Owner": "Josh Krantz",
+        "Property": "Metuchen, NJ - 827 West Kelly Street - Listing 26",
+        "Deal: Deal Name": "Metuchen, NJ - 827 West Kelly Street - Listing 26",
+        "Deal: Record Type": "Lease",
+        "Asking Price": "",
+        "Lease Rate": "",
+        "Listing Effective Date": "11/4/2026",
+        "Listing Expiration Date": "5/3/2027",
+        "Square Footage": "24000",
+        "Acreage": "3.02",
+        "Lease Square Footage": "",
+        "broker_name": "Josh Krantz",
+        "broker_email": "jkrantz@binswanger.com",
+        "address": "827 West Kelly Street, Metuchen, NJ",
+        "city_state": "Metuchen, NJ",
+        "street_address": "827 West Kelly Street",
+        "deal_name": "Metuchen, NJ - 827 West Kelly Street - Listing 26",
+        "record_type": "Lease",
+        "asking_price": "",
+        "lease_rate": "",
+        "listing_effective_date": "11/4/2026",
+        "listing_expiration_date": "5/3/2027",
+        "square_footage": "24000",
+        "acreage": "3.02",
+        "lease_square_footage": "",
+        "listing_url": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -74.322748,
+          40.550707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "Owner": "Matt Corrigan",
         "Property": "Warminster, PA - 1550 Mearns Road - Listing 26",
         "Deal: Deal Name": "Warminster, PA - 1550 Mearns Road - Listing 26",
@@ -3538,120 +3614,6 @@
     {
       "type": "Feature",
       "properties": {
-        "Owner": "Jonathan Elkins",
-        "Property": "Waterbury, CT - 122 Avenue of Industry - Listing 25",
-        "Deal: Deal Name": "Waterbury, CT - 122 Avenue of Industry - Listing 25",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "3500000",
-        "Lease Rate": "",
-        "Listing Effective Date": "8/27/2025",
-        "Listing Expiration Date": "8/26/2026",
-        "Square Footage": "39415",
-        "Acreage": "2.94",
-        "Lease Square Footage": "",
-        "broker_name": "Jonathan Elkins",
-        "broker_email": "JElkins@binswanger.com",
-        "address": "122 Avenue of Industry, Waterbury, CT",
-        "city_state": "Waterbury, CT",
-        "street_address": "122 Avenue of Industry",
-        "deal_name": "Waterbury, CT - 122 Avenue of Industry - Listing 25",
-        "record_type": "Sale",
-        "asking_price": "3500000",
-        "lease_rate": "",
-        "listing_effective_date": "8/27/2025",
-        "listing_expiration_date": "8/26/2026",
-        "square_footage": "39415",
-        "acreage": "2.94",
-        "lease_square_footage": "",
-        "listing_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -72.966338,
-          41.55066
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Chris Pennington",
-        "Property": "Chester, PA - 800 West Front Street - Listing 25",
-        "Deal: Deal Name": "Chester, PA - 800 West Front Street - Listing 25",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "11/24/2025",
-        "Listing Expiration Date": "8/23/2026",
-        "Square Footage": "55000",
-        "Acreage": "2.89",
-        "Lease Square Footage": "",
-        "broker_name": "Chris Pennington",
-        "broker_email": "Cpennington@binswanger.com",
-        "address": "800 West Front Street, Chester, PA",
-        "city_state": "Chester, PA",
-        "street_address": "800 West Front Street",
-        "deal_name": "Chester, PA - 800 West Front Street - Listing 25",
-        "record_type": "Sale",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "11/24/2025",
-        "listing_expiration_date": "8/23/2026",
-        "square_footage": "55000",
-        "acreage": "2.89",
-        "lease_square_footage": "",
-        "listing_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.370482,
-          39.839489
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Bob Corr",
-        "Property": "Toms River, NJ - 1730 Hooper Avenue - Listing 25",
-        "Deal: Deal Name": "Toms River, NJ - 1730 Hooper Avenue - Listing 25",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "300000",
-        "Lease Rate": "",
-        "Listing Effective Date": "9/1/2025",
-        "Listing Expiration Date": "8/31/2026",
-        "Square Footage": "",
-        "Acreage": "2.8",
-        "Lease Square Footage": "",
-        "broker_name": "Bob Corr",
-        "broker_email": "Rcorr@binswanger.com",
-        "address": "1730 Hooper Avenue, Toms River, NJ",
-        "city_state": "Toms River, NJ",
-        "street_address": "1730 Hooper Avenue",
-        "deal_name": "Toms River, NJ - 1730 Hooper Avenue - Listing 25",
-        "record_type": "Sale",
-        "asking_price": "300000",
-        "lease_rate": "",
-        "listing_effective_date": "9/1/2025",
-        "listing_expiration_date": "8/31/2026",
-        "square_footage": "",
-        "acreage": "2.8",
-        "lease_square_footage": "",
-        "listing_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.15209,
-          40.004962
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "Owner": "Chris Pennington",
         "Property": "Philadelphia, PA - 2202-14 East Allegheny Avenue - Listing 26",
         "Deal: Deal Name": "Philadelphia, PA - 2202-14 East Allegheny Avenue - Listing 26",
@@ -3677,51 +3639,13 @@
         "square_footage": "",
         "acreage": "2.8",
         "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1680224-lease"
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1712594-lease"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -75.10972,
           39.9903
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Carson Erard",
-        "Property": "Denver, CO - 11001 East 53rd Avenue- Listing 26",
-        "Deal: Deal Name": "Denver, CO - 11001 East 53rd Avenue- Listing 26",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "1/6/2026",
-        "Listing Expiration Date": "1/5/2027",
-        "Square Footage": "47898",
-        "Acreage": "2.4288",
-        "Lease Square Footage": "",
-        "broker_name": "Carson Erard",
-        "broker_email": "cerard@binswanger.com",
-        "address": "11001 East 53rd Avenue- Listing 26, Denver, CO",
-        "city_state": "Denver, CO",
-        "street_address": "11001 East 53rd Avenue- Listing 26",
-        "deal_name": "Denver, CO - 11001 East 53rd Avenue- Listing 26",
-        "record_type": "Sale",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "1/6/2026",
-        "listing_expiration_date": "1/5/2027",
-        "square_footage": "47898",
-        "acreage": "2.4288",
-        "lease_square_footage": "",
-        "listing_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -104.85998,
-          39.79344
         ]
       }
     },
@@ -3766,82 +3690,6 @@
     {
       "type": "Feature",
       "properties": {
-        "Owner": "Matt Corrigan",
-        "Property": "Warminster/Ivyland, PA - 120-130 Industrial Drive - Listing 26",
-        "Deal: Deal Name": "Warminster/Ivyland, PA - 120-130 Industrial Drive - Listing 26",
-        "Deal: Record Type": "Lease",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "4/27/2026",
-        "Listing Expiration Date": "8/25/2026",
-        "Square Footage": "24000",
-        "Acreage": "2.2",
-        "Lease Square Footage": "",
-        "broker_name": "Matt Corrigan",
-        "broker_email": "MCorrigan@binswanger.com",
-        "address": "120-130 Industrial Drive, Warminster/Ivyland, PA",
-        "city_state": "Warminster/Ivyland, PA",
-        "street_address": "120-130 Industrial Drive",
-        "deal_name": "Warminster/Ivyland, PA - 120-130 Industrial Drive - Listing 26",
-        "record_type": "Lease",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "4/27/2026",
-        "listing_expiration_date": "8/25/2026",
-        "square_footage": "24000",
-        "acreage": "2.2",
-        "lease_square_footage": "",
-        "listing_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.058168,
-          40.225112
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Chris Pennington",
-        "Property": "Philadelphia, PA - 3700 Kensington Avenue - Listing 26",
-        "Deal: Deal Name": "Philadelphia, PA - 3700 Kensington Avenue - Listing 26",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "1/9/2026",
-        "Listing Expiration Date": "1/8/2027",
-        "Square Footage": "85064",
-        "Acreage": "2.04",
-        "Lease Square Footage": "",
-        "broker_name": "Chris Pennington",
-        "broker_email": "Cpennington@binswanger.com",
-        "address": "3700 Kensington Avenue, Philadelphia, PA",
-        "city_state": "Philadelphia, PA",
-        "street_address": "3700 Kensington Avenue",
-        "deal_name": "Philadelphia, PA - 3700 Kensington Avenue - Listing 26",
-        "record_type": "Sale",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "1/9/2026",
-        "listing_expiration_date": "1/8/2027",
-        "square_footage": "85064",
-        "acreage": "2.04",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1629708-sale"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.10088,
-          40.003854
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "Owner": "Chris Pennington",
         "Property": "Philadelphia, PA - 2701 Bridge Street - Listing 25",
         "Deal: Deal Name": "Philadelphia, PA - 2701 Bridge Street - Listing 25",
@@ -3880,45 +3728,7 @@
     {
       "type": "Feature",
       "properties": {
-        "Owner": "Matt Corrigan",
-        "Property": "Warminster, PA - 125 Industrial Drive - Listing 25",
-        "Deal: Deal Name": "Warminster, PA - 125 Industrial Drive - Listing 25",
-        "Deal: Record Type": "Lease",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "9/2/2025",
-        "Listing Expiration Date": "9/1/2026",
-        "Square Footage": "21252",
-        "Acreage": "2",
-        "Lease Square Footage": "",
-        "broker_name": "Matt Corrigan",
-        "broker_email": "MCorrigan@binswanger.com",
-        "address": "125 Industrial Drive, Warminster, PA",
-        "city_state": "Warminster, PA",
-        "street_address": "125 Industrial Drive",
-        "deal_name": "Warminster, PA - 125 Industrial Drive - Listing 25",
-        "record_type": "Lease",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "9/2/2025",
-        "listing_expiration_date": "9/1/2026",
-        "square_footage": "21252",
-        "acreage": "2",
-        "lease_square_footage": "",
-        "listing_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.061019,
-          40.227376
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Matthew Fennelly",
+        "Owner": "Michael Torsiello",
         "Property": "South Plainfield, NJ - 3301-3393 South Clinton Ave, Bldg B - Listing 26",
         "Deal: Deal Name": "South Plainfield, NJ - 3301-3393 South Clinton Ave, Bldg B - Listing 26",
         "Deal: Record Type": "Lease",
@@ -3929,8 +3739,8 @@
         "Square Footage": "22000",
         "Acreage": "1.97",
         "Lease Square Footage": "",
-        "broker_name": "Matthew Fennelly",
-        "broker_email": "MFennelly@binswanger.com",
+        "broker_name": "Michael Torsiello",
+        "broker_email": "mtorsiello@binswanger.com",
         "address": "3301-3393 South Clinton Ave, Bldg B, South Plainfield, NJ",
         "city_state": "South Plainfield, NJ",
         "street_address": "3301-3393 South Clinton Ave, Bldg B",
@@ -3957,8 +3767,8 @@
       "type": "Feature",
       "properties": {
         "Owner": "Michael Torsiello",
-        "Property": "Gloucester City, NJ - 410 Jersey Avenue - Listing 25",
-        "Deal: Deal Name": "Gloucester City, NJ - 410 Jersey Avenue - Listing 25",
+        "Property": "Gloucester City, NJ - 410-426 Jersey Avenue - Listing 25",
+        "Deal: Deal Name": "Gloucester City, NJ - 410-426 Jersey Avenue - Listing 25",
         "Deal: Record Type": "Lease",
         "Asking Price": "",
         "Lease Rate": "",
@@ -3969,10 +3779,10 @@
         "Lease Square Footage": "",
         "broker_name": "Michael Torsiello",
         "broker_email": "mtorsiello@binswanger.com",
-        "address": "410 Jersey Avenue, Gloucester City, NJ",
+        "address": "410-426 Jersey Avenue, Gloucester City, NJ",
         "city_state": "Gloucester City, NJ",
-        "street_address": "410 Jersey Avenue",
-        "deal_name": "Gloucester City, NJ - 410 Jersey Avenue - Listing 25",
+        "street_address": "410-426 Jersey Avenue",
+        "deal_name": "Gloucester City, NJ - 410-426 Jersey Avenue - Listing 25",
         "record_type": "Lease",
         "asking_price": "",
         "lease_rate": "",
@@ -3986,8 +3796,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.126716,
-          39.893082
+          -75.124412,
+          39.890842
         ]
       }
     },
@@ -4026,6 +3836,44 @@
         "coordinates": [
           -75.128142,
           39.93035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Tim Pennington",
+        "Property": "King of Prussia, PA - 120 Hansen Access Road - Listing 26",
+        "Deal: Deal Name": "King of Prussia, PA - 120 Hansen Access Road - Listing 26",
+        "Deal: Record Type": "Sale",
+        "Asking Price": "",
+        "Lease Rate": "",
+        "Listing Effective Date": "11/30/2026",
+        "Listing Expiration Date": "11/29/2027",
+        "Square Footage": "3124",
+        "Acreage": "1.74",
+        "Lease Square Footage": "",
+        "broker_name": "Tim Pennington",
+        "broker_email": "tpennington@binswanger.com",
+        "address": "120 Hansen Access Road, King of Prussia, PA",
+        "city_state": "King of Prussia, PA",
+        "street_address": "120 Hansen Access Road",
+        "deal_name": "King of Prussia, PA - 120 Hansen Access Road - Listing 26",
+        "record_type": "Sale",
+        "asking_price": "",
+        "lease_rate": "",
+        "listing_effective_date": "11/30/2026",
+        "listing_expiration_date": "11/29/2027",
+        "square_footage": "3124",
+        "acreage": "1.74",
+        "lease_square_footage": "",
+        "listing_url": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.358531,
+          40.086802
         ]
       }
     },
@@ -4292,6 +4140,44 @@
         "coordinates": [
           -75.283275,
           40.23743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Brooke Oldt",
+        "Property": "New Bedford, MA - 2277 Purchase Street - Listing 26",
+        "Deal: Deal Name": "New Bedford, MA - 2277 Purchase Street - Listing 26",
+        "Deal: Record Type": "Sale",
+        "Asking Price": "525000",
+        "Lease Rate": "",
+        "Listing Effective Date": "11/18/2026",
+        "Listing Expiration Date": "11/17/2027",
+        "Square Footage": "6036",
+        "Acreage": "1.21",
+        "Lease Square Footage": "",
+        "broker_name": "Brooke Oldt",
+        "broker_email": "boldt@binswanger.com",
+        "address": "2277 Purchase Street, New Bedford, MA",
+        "city_state": "New Bedford, MA",
+        "street_address": "2277 Purchase Street",
+        "deal_name": "New Bedford, MA - 2277 Purchase Street - Listing 26",
+        "record_type": "Sale",
+        "asking_price": "525000",
+        "lease_rate": "",
+        "listing_effective_date": "11/18/2026",
+        "listing_expiration_date": "11/17/2027",
+        "square_footage": "6036",
+        "acreage": "1.21",
+        "lease_square_footage": "",
+        "listing_url": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -70.93408,
+          41.65888
         ]
       }
     },
@@ -4627,13 +4513,51 @@
         "square_footage": "53616",
         "acreage": "1.036",
         "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1585514-sale"
+        "listing_url": ""
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
           -75.187127,
           39.997847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Chris Pennington",
+        "Property": "Upper Darby, PA - 7700 & 7704 West Chester Pike - Listing 26",
+        "Deal: Deal Name": "Upper Darby, PA - 7700 & 7704 West Chester Pike - Listing 26",
+        "Deal: Record Type": "Sale",
+        "Asking Price": "2000000",
+        "Lease Rate": "",
+        "Listing Effective Date": "10/20/2026",
+        "Listing Expiration Date": "10/19/2027",
+        "Square Footage": "18559",
+        "Acreage": "1.01",
+        "Lease Square Footage": "",
+        "broker_name": "Chris Pennington",
+        "broker_email": "Cpennington@binswanger.com",
+        "address": "7700 & 7704 West Chester Pike, Upper Darby, PA",
+        "city_state": "Upper Darby, PA",
+        "street_address": "7700 & 7704 West Chester Pike",
+        "deal_name": "Upper Darby, PA - 7700 & 7704 West Chester Pike - Listing 26",
+        "record_type": "Sale",
+        "asking_price": "2000000",
+        "lease_rate": "",
+        "listing_effective_date": "10/20/2026",
+        "listing_expiration_date": "10/19/2027",
+        "square_footage": "18559",
+        "acreage": "1.01",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1721398-sale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.27263,
+          39.964168
         ]
       }
     },
@@ -4672,6 +4596,44 @@
         "coordinates": [
           -74.99084,
           40.042609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Chris Pennington",
+        "Property": "Audubon, PA - 2797 Egypt Road - Listing 26",
+        "Deal: Deal Name": "Audubon, PA - 2797 Egypt Road - Listing 26",
+        "Deal: Record Type": "Sale",
+        "Asking Price": "1650000",
+        "Lease Rate": "",
+        "Listing Effective Date": "11/16/2026",
+        "Listing Expiration Date": "5/15/2027",
+        "Square Footage": "7284",
+        "Acreage": "1",
+        "Lease Square Footage": "",
+        "broker_name": "Chris Pennington",
+        "broker_email": "Cpennington@binswanger.com",
+        "address": "2797 Egypt Road, Audubon, PA",
+        "city_state": "Audubon, PA",
+        "street_address": "2797 Egypt Road",
+        "deal_name": "Audubon, PA - 2797 Egypt Road - Listing 26",
+        "record_type": "Sale",
+        "asking_price": "1650000",
+        "lease_rate": "",
+        "listing_effective_date": "11/16/2026",
+        "listing_expiration_date": "5/15/2027",
+        "square_footage": "7284",
+        "acreage": "1",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1720958-sale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.431291,
+          40.128402
         ]
       }
     },
@@ -4792,38 +4754,38 @@
     {
       "type": "Feature",
       "properties": {
-        "Owner": "Chris Pennington",
-        "Property": "Philadelphia, PA - 8130 Roosevelt Boulevard - Listing 25",
-        "Deal: Deal Name": "Philadelphia, PA - 8130 Roosevelt Boulevard - Listing 25",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "2950000",
-        "Lease Rate": "",
-        "Listing Effective Date": "9/9/2025",
-        "Listing Expiration Date": "9/8/2026",
-        "Square Footage": "10347",
-        "Acreage": "0.88",
+        "Owner": "Jason Ostach",
+        "Property": "Philadelphia, PA - 3501 and 3521 Tulip, 3598R and 3550R-98 Aramingo - Listing 26",
+        "Deal: Deal Name": "Philadelphia, PA - 3501 and 3521 Tulip, 3598R and 3550R-98 Aramingo - Listing 26",
+        "Deal: Record Type": "Lease",
+        "Asking Price": "",
+        "Lease Rate": "8500",
+        "Listing Effective Date": "11/20/2026",
+        "Listing Expiration Date": "5/19/2027",
+        "Square Footage": "4400",
+        "Acreage": "0.89",
         "Lease Square Footage": "",
-        "broker_name": "Chris Pennington",
-        "broker_email": "Cpennington@binswanger.com",
-        "address": "8130 Roosevelt Boulevard, Philadelphia, PA",
+        "broker_name": "Jason Ostach",
+        "broker_email": "jostach@binswanger.com",
+        "address": "3501 and 3521 Tulip, 3598R and 3550R-98 Aramingo, Philadelphia, PA",
         "city_state": "Philadelphia, PA",
-        "street_address": "8130 Roosevelt Boulevard",
-        "deal_name": "Philadelphia, PA - 8130 Roosevelt Boulevard - Listing 25",
-        "record_type": "Sale",
-        "asking_price": "2950000",
-        "lease_rate": "",
-        "listing_effective_date": "9/9/2025",
-        "listing_expiration_date": "9/8/2026",
-        "square_footage": "10347",
-        "acreage": "0.88",
+        "street_address": "3501 and 3521 Tulip, 3598R and 3550R-98 Aramingo",
+        "deal_name": "Philadelphia, PA - 3501 and 3521 Tulip, 3598R and 3550R-98 Aramingo - Listing 26",
+        "record_type": "Lease",
+        "asking_price": "",
+        "lease_rate": "8500",
+        "listing_effective_date": "11/20/2026",
+        "listing_expiration_date": "5/19/2027",
+        "square_footage": "4400",
+        "acreage": "0.89",
         "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1549955-sale"
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=2-Penn-Center-sublease"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.045412,
-          40.059117
+          -75.166853,
+          39.952756
         ]
       }
     },
@@ -4862,6 +4824,44 @@
         "coordinates": [
           -75.107509,
           40.008945
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "Owner": "Rob Gemerchak",
+        "Property": "Washington, PA - 650 & 670 Airport Road - Listing 26",
+        "Deal: Deal Name": "Washington, PA - 650 & 670 Airport Road - Listing 26",
+        "Deal: Record Type": "Sale",
+        "Asking Price": "",
+        "Lease Rate": "",
+        "Listing Effective Date": "12/3/2026",
+        "Listing Expiration Date": "4/3/2027",
+        "Square Footage": "14960",
+        "Acreage": "0.8",
+        "Lease Square Footage": "",
+        "broker_name": "Rob Gemerchak",
+        "broker_email": "rgemerchak@binswanger.com",
+        "address": "650 & 670 Airport Road, Washington, PA",
+        "city_state": "Washington, PA",
+        "street_address": "650 & 670 Airport Road",
+        "deal_name": "Washington, PA - 650 & 670 Airport Road - Listing 26",
+        "record_type": "Sale",
+        "asking_price": "",
+        "lease_rate": "",
+        "listing_effective_date": "12/3/2026",
+        "listing_expiration_date": "4/3/2027",
+        "square_footage": "14960",
+        "acreage": "0.8",
+        "lease_square_footage": "",
+        "listing_url": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -80.289671,
+          40.134771
         ]
       }
     },
@@ -4976,44 +4976,6 @@
         "coordinates": [
           -75.160024,
           40.007534
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Chris Pennington",
-        "Property": "Philadelphia, PA - 1530 South Christopher Columbus Boulevard - Listing 26",
-        "Deal: Deal Name": "Philadelphia, PA - 1530 South Christopher Columbus Boulevard - Listing 26",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "2/12/2026",
-        "Listing Expiration Date": "8/11/2026",
-        "Square Footage": "6235",
-        "Acreage": "0.63",
-        "Lease Square Footage": "",
-        "broker_name": "Chris Pennington",
-        "broker_email": "Cpennington@binswanger.com",
-        "address": "1530 South Christopher Columbus Boulevard, Philadelphia, PA",
-        "city_state": "Philadelphia, PA",
-        "street_address": "1530 South Christopher Columbus Boulevard",
-        "deal_name": "Philadelphia, PA - 1530 South Christopher Columbus Boulevard - Listing 26",
-        "record_type": "Sale",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "2/12/2026",
-        "listing_expiration_date": "8/11/2026",
-        "square_footage": "6235",
-        "acreage": "0.63",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1613029-sale"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.145587,
-          39.927721
         ]
       }
     },
@@ -5743,8 +5705,8 @@
       "type": "Feature",
       "properties": {
         "Owner": "Nicholas Maras",
-        "Property": "Lansdowne, PA - 25 South 2nd Street - Listing 26",
-        "Deal: Deal Name": "Lansdowne, PA - 25 South 2nd Street - Listing 26",
+        "Property": "Lansdowne, PA - 25 2nd Street - Listing 26",
+        "Deal: Deal Name": "Lansdowne, PA - 25 2nd Street - Listing 26",
         "Deal: Record Type": "Lease",
         "Asking Price": "",
         "Lease Rate": "",
@@ -5755,10 +5717,10 @@
         "Lease Square Footage": "",
         "broker_name": "Nicholas Maras",
         "broker_email": "NMaras@binswanger.com",
-        "address": "25 South 2nd Street, Lansdowne, PA",
+        "address": "25 2nd Street, Lansdowne, PA",
         "city_state": "Lansdowne, PA",
-        "street_address": "25 South 2nd Street",
-        "deal_name": "Lansdowne, PA - 25 South 2nd Street - Listing 26",
+        "street_address": "25 2nd Street",
+        "deal_name": "Lansdowne, PA - 25 2nd Street - Listing 26",
         "record_type": "Lease",
         "asking_price": "",
         "lease_rate": "",
@@ -6008,38 +5970,38 @@
     {
       "type": "Feature",
       "properties": {
-        "Owner": "Nicholas Giganti",
-        "Property": "Philadelphia, PA - 251 South 12th Street - Listing 26",
-        "Deal: Deal Name": "Philadelphia, PA - 251 South 12th Street - Listing 26",
+        "Owner": "Michael Torsiello",
+        "Property": "Trenton, NJ - 1659-1700 Calhoun Street - Listing 26",
+        "Deal: Deal Name": "Trenton, NJ - 1659-1700 Calhoun Street - Listing 26",
         "Deal: Record Type": "Sale",
-        "Asking Price": "1500000",
+        "Asking Price": "8500000",
         "Lease Rate": "",
-        "Listing Effective Date": "7/31/2026",
-        "Listing Expiration Date": "1/30/2027",
-        "Square Footage": "2664",
-        "Acreage": "0.03",
+        "Listing Effective Date": "5/22/2026",
+        "Listing Expiration Date": "5/21/2027",
+        "Square Footage": "",
+        "Acreage": "",
         "Lease Square Footage": "",
-        "broker_name": "Nicholas Giganti",
-        "broker_email": "ngiganti@binswanger.com",
-        "address": "251 South 12th Street, Philadelphia, PA",
-        "city_state": "Philadelphia, PA",
-        "street_address": "251 South 12th Street",
-        "deal_name": "Philadelphia, PA - 251 South 12th Street - Listing 26",
+        "broker_name": "Michael Torsiello",
+        "broker_email": "mtorsiello@binswanger.com",
+        "address": "1659-1700 Calhoun Street, Trenton, NJ",
+        "city_state": "Trenton, NJ",
+        "street_address": "1659-1700 Calhoun Street",
+        "deal_name": "Trenton, NJ - 1659-1700 Calhoun Street - Listing 26",
         "record_type": "Sale",
-        "asking_price": "1500000",
+        "asking_price": "8500000",
         "lease_rate": "",
-        "listing_effective_date": "7/31/2026",
-        "listing_expiration_date": "1/30/2027",
-        "square_footage": "2664",
-        "acreage": "0.03",
+        "listing_effective_date": "5/22/2026",
+        "listing_expiration_date": "5/21/2027",
+        "square_footage": "",
+        "acreage": "",
         "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1681226-sale"
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1655908-sale"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -75.160682,
-          39.947138
+          -74.766782,
+          40.230825
         ]
       }
     },
@@ -6084,6 +6046,44 @@
     {
       "type": "Feature",
       "properties": {
+        "Owner": "Nicholas Maras",
+        "Property": "Broomall, PA - 501 Abbott Drive - Listing 26",
+        "Deal: Deal Name": "Broomall, PA - 501 Abbott Drive - Listing 26",
+        "Deal: Record Type": "Lease",
+        "Asking Price": "",
+        "Lease Rate": "",
+        "Listing Effective Date": "11/19/2026",
+        "Listing Expiration Date": "5/18/2027",
+        "Square Footage": "2181",
+        "Acreage": "",
+        "Lease Square Footage": "",
+        "broker_name": "Nicholas Maras",
+        "broker_email": "NMaras@binswanger.com",
+        "address": "501 Abbott Drive, Broomall, PA",
+        "city_state": "Broomall, PA",
+        "street_address": "501 Abbott Drive",
+        "deal_name": "Broomall, PA - 501 Abbott Drive - Listing 26",
+        "record_type": "Lease",
+        "asking_price": "",
+        "lease_rate": "",
+        "listing_effective_date": "11/19/2026",
+        "listing_expiration_date": "5/18/2027",
+        "square_footage": "2181",
+        "acreage": "",
+        "lease_square_footage": "",
+        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1721706-lease"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.338605,
+          39.959354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "Owner": "David Barber",
         "Property": "Opelika, AL - 1800 Crawford Road - Listing 22",
         "Deal: Deal Name": "Opelika, AL - 1800 Crawford Road - Listing 22",
@@ -6122,6 +6122,44 @@
     {
       "type": "Feature",
       "properties": {
+        "Owner": "Zach Binswanger",
+        "Property": "Toronto, ON - 45 Rolark Drive - Listing 26",
+        "Deal: Deal Name": "Toronto, ON - 45 Rolark Drive - Listing 26",
+        "Deal: Record Type": "Sale",
+        "Asking Price": "21500000",
+        "Lease Rate": "",
+        "Listing Effective Date": "9/17/2026",
+        "Listing Expiration Date": "6/17/2027",
+        "Square Footage": "70071",
+        "Acreage": "",
+        "Lease Square Footage": "",
+        "broker_name": "Zach Binswanger",
+        "broker_email": "zbinswanger@binswanger.com",
+        "address": "45 Rolark Drive, Toronto, ON",
+        "city_state": "Toronto, ON",
+        "street_address": "45 Rolark Drive",
+        "deal_name": "Toronto, ON - 45 Rolark Drive - Listing 26",
+        "record_type": "Sale",
+        "asking_price": "21500000",
+        "lease_rate": "",
+        "listing_effective_date": "9/17/2026",
+        "listing_expiration_date": "6/17/2027",
+        "square_footage": "70071",
+        "acreage": "",
+        "lease_square_footage": "",
+        "listing_url": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -79.294169,
+          43.765609
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "Owner": "Bob Corr",
         "Property": "West Deptford, NJ - 1571 Imperial Way - Listing 26",
         "Deal: Deal Name": "West Deptford, NJ - 1571 Imperial Way - Listing 26",
@@ -6154,44 +6192,6 @@
         "coordinates": [
           -75.202151,
           39.830041
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Doug Faris",
-        "Property": "Lenoir, NC - 840  SW Complex Street  - Listing 24",
-        "Deal: Deal Name": "Lenoir, NC - 840  SW Complex Street  - Listing 24",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "8/27/2024",
-        "Listing Expiration Date": "9/2/2026",
-        "Square Footage": "492000",
-        "Acreage": "",
-        "Lease Square Footage": "",
-        "broker_name": "Doug Faris",
-        "broker_email": "DFaris@binswanger.com",
-        "address": "840  SW Complex Street, Lenoir, NC",
-        "city_state": "Lenoir, NC",
-        "street_address": "840  SW Complex Street",
-        "deal_name": "Lenoir, NC - 840  SW Complex Street  - Listing 24",
-        "record_type": "Sale",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "8/27/2024",
-        "listing_expiration_date": "9/2/2026",
-        "square_footage": "492000",
-        "acreage": "",
-        "lease_square_footage": "",
-        "listing_url": ""
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -81.56978,
-          35.88588
         ]
       }
     },
@@ -6268,44 +6268,6 @@
         "coordinates": [
           -75.169736,
           39.955705
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Chris Pennington",
-        "Property": "Conshohocken, PA - 407 Alan Wood Road - Listing 23",
-        "Deal: Deal Name": "Conshohocken, PA - 407 Alan Wood Road - Listing 23",
-        "Deal: Record Type": "Lease",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "10/31/2023",
-        "Listing Expiration Date": "9/2/2026",
-        "Square Footage": "6796",
-        "Acreage": "",
-        "Lease Square Footage": "",
-        "broker_name": "Chris Pennington",
-        "broker_email": "Cpennington@binswanger.com",
-        "address": "407 Alan Wood Road, Conshohocken, PA",
-        "city_state": "Conshohocken, PA",
-        "street_address": "407 Alan Wood Road",
-        "deal_name": "Conshohocken, PA - 407 Alan Wood Road - Listing 23",
-        "record_type": "Lease",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "10/31/2023",
-        "listing_expiration_date": "9/2/2026",
-        "square_footage": "6796",
-        "acreage": "",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=901443-lease"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -75.31098,
-          40.09353
         ]
       }
     },
@@ -6464,6 +6426,44 @@
     {
       "type": "Feature",
       "properties": {
+        "Owner": "Chris Pennington",
+        "Property": "Philadelphia, PA - 11600 Caroline Road - Listing 26",
+        "Deal: Deal Name": "Philadelphia, PA - 11600 Caroline Road - Listing 26",
+        "Deal: Record Type": "Lease",
+        "Asking Price": "",
+        "Lease Rate": "",
+        "Listing Effective Date": "11/20/2026",
+        "Listing Expiration Date": "11/19/2027",
+        "Square Footage": "25953",
+        "Acreage": "",
+        "Lease Square Footage": "",
+        "broker_name": "Chris Pennington",
+        "broker_email": "Cpennington@binswanger.com",
+        "address": "11600 Caroline Road, Philadelphia, PA",
+        "city_state": "Philadelphia, PA",
+        "street_address": "11600 Caroline Road",
+        "deal_name": "Philadelphia, PA - 11600 Caroline Road - Listing 26",
+        "record_type": "Lease",
+        "asking_price": "",
+        "lease_rate": "",
+        "listing_effective_date": "11/20/2026",
+        "listing_expiration_date": "11/19/2027",
+        "square_footage": "25953",
+        "acreage": "",
+        "lease_square_footage": "",
+        "listing_url": ""
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -75.005585,
+          40.097744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "Owner": "Tim Pennington",
         "Property": "Chambersburg, PA - 1050 Superior Avenue and Lot 5-111 - Listing 25",
         "Deal: Deal Name": "Chambersburg, PA - 1050 Superior Avenue and Lot 5-111 - Listing 25",
@@ -6496,44 +6496,6 @@
         "coordinates": [
           -77.634762,
           39.98728
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Carson Erard",
-        "Property": "Salt Lake City, UT - 1195 North 6550 West - Listing 25",
-        "Deal: Deal Name": "Salt Lake City, UT - 1195 North 6550 West - Listing 25",
-        "Deal: Record Type": "Lease",
-        "Asking Price": "",
-        "Lease Rate": "",
-        "Listing Effective Date": "8/19/2025",
-        "Listing Expiration Date": "8/18/2026",
-        "Square Footage": "150000",
-        "Acreage": "",
-        "Lease Square Footage": "",
-        "broker_name": "Carson Erard",
-        "broker_email": "cerard@binswanger.com",
-        "address": "1195 North 6550 West, Salt Lake City, UT",
-        "city_state": "Salt Lake City, UT",
-        "street_address": "1195 North 6550 West",
-        "deal_name": "Salt Lake City, UT - 1195 North 6550 West - Listing 25",
-        "record_type": "Lease",
-        "asking_price": "",
-        "lease_rate": "",
-        "listing_effective_date": "8/19/2025",
-        "listing_expiration_date": "8/18/2026",
-        "square_footage": "150000",
-        "acreage": "",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1195-n-6550-w"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -112.050837,
-          40.79447
         ]
       }
     },
@@ -6724,44 +6686,6 @@
         "coordinates": [
           -75.143376,
           39.950364
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "Owner": "Matthew Fennelly",
-        "Property": "Trenton, NJ - 1659-1700 Calhoun Street - Listing 26",
-        "Deal: Deal Name": "Trenton, NJ - 1659-1700 Calhoun Street - Listing 26",
-        "Deal: Record Type": "Sale",
-        "Asking Price": "8500000",
-        "Lease Rate": "",
-        "Listing Effective Date": "5/22/2026",
-        "Listing Expiration Date": "5/21/2027",
-        "Square Footage": "",
-        "Acreage": "",
-        "Lease Square Footage": "",
-        "broker_name": "Matthew Fennelly",
-        "broker_email": "MFennelly@binswanger.com",
-        "address": "1659-1700 Calhoun Street, Trenton, NJ",
-        "city_state": "Trenton, NJ",
-        "street_address": "1659-1700 Calhoun Street",
-        "deal_name": "Trenton, NJ - 1659-1700 Calhoun Street - Listing 26",
-        "record_type": "Sale",
-        "asking_price": "8500000",
-        "lease_rate": "",
-        "listing_effective_date": "5/22/2026",
-        "listing_expiration_date": "5/21/2027",
-        "square_footage": "",
-        "acreage": "",
-        "lease_square_footage": "",
-        "listing_url": "https://www.binswanger.com/who-we-are/featured-properties/?propertyId=1655908-sale"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.766782,
-          40.230825
         ]
       }
     }
